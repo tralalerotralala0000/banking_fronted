@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero-section {
+  background-color: #5044d0;
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.hero-content h1{
+  font-size:3
+}
